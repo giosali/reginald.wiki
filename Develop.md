@@ -1,1 +1,1 @@
-This is a developer page.
+This documentation is intended to help developers expand on **Reginald**.

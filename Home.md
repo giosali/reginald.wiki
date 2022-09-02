@@ -4,6 +4,16 @@ This documentation is intended to help users using **Reginald**.
 
 ## Keywords
 
+### `empty recycle bin`
+
+<sup><b>Type: Input</b></sup>
+
+The `empty recycle bin` keyword allows you to empty your Recycle Bin.
+
+#### Key
+
+`empty recycle bin`
+
 ### `timer`
 
 <sup><b>Type: Key input</b></sup>
@@ -53,10 +63,6 @@ The `timers` keyword shows a list of active [`timer`](#timer)'s.
 #### Key
 
 `timers`
-
-#### Input
-
-None.
 
 ### Remarks
 

@@ -43,3 +43,21 @@ Here's some ways you can express time units:
 | Second | second, seconds, sec, secs, s |
 
 </div>
+
+### `timers`
+
+<sup><b>Type: Input</b></sup>
+
+The `timers` keyword shows a list of active [`timer`](#timer)'s.
+
+#### Key
+
+`timers`
+
+#### Input
+
+None.
+
+### Remarks
+
+If you press and hold the <kbd>Alt</kbd> key while one of the timers is selected, the caption will be replaced with a message stating that you can cancel the timer by pressing the <kbd>Enter</kbd> key.

@@ -8,7 +8,7 @@ This documentation is intended to help users using **Reginald**.
 
 <sup><b>Type: Input</b></sup>
 
-The `empty recycle bin` keyword allows you to empty your Recycle Bin.
+Empties the Recycle Bin.
 
 #### Key
 

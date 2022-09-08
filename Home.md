@@ -18,11 +18,25 @@ Empties the Recycle Bin.
 
 `empty recycle bin`
 
+### `quit`
+
+<sup><b>Type: Key input</b></sup>
+
+Exits out of applications that contain a top-level window.
+
+#### Key
+
+`quit`
+
+#### Input
+
+The name of an application.
+
 ### `timer`
 
 <sup><b>Type: Key input</b></sup>
 
-The `timer` keyword allows you to set a timer that will trigger a notification after a given amount of time.
+Sets a timer that will trigger a notification after a given amount of time.
 
 #### Key
 

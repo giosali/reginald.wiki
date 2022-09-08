@@ -10,6 +10,10 @@ This documentation is intended to help users using **Reginald**.
 
 Empties the Recycle Bin.
 
+> __Note__
+>
+> There's a possibility that **Reginald** may not be able to empty the Recycle Bin because the Recycle Bin contains items that were moved there from a protected folder such as `Program Files`.
+
 #### Key
 
 `empty recycle bin`

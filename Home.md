@@ -4,6 +4,20 @@ This documentation is intended to help users using **Reginald**.
 
 ## Keywords
 
+### `clear clipboard`
+
+<sup><b>Type: Input</b></sup>
+
+Empties the entirety of Reginald's clipboard.
+
+#### Key
+
+`clear clipboard`
+
+#### Remarks
+
+This will not empty Windows's clipboard.
+
 ### `empty recycle bin`
 
 <sup><b>Type: Input</b></sup>

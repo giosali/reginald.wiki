@@ -32,6 +32,20 @@ Empties the Recycle Bin.
 
 `empty recycle bin`
 
+### `forcequit`
+
+<sup><b>Type: Key Input</b></sup>
+
+Forcibly quits applications that contain a top-level window without prompting to save unsaved progress.
+
+#### Key
+
+`forcequit`
+
+#### Input
+
+The name of an application.
+
 ### `quit`
 
 <sup><b>Type: Key input</b></sup>
